@@ -54,7 +54,11 @@
 | [eda_zh_bert](https://github.com/thinkwee/eda_zh_bert) | A simple NLP augmentation tool, for Chinese |
 
 
-### 📑 Something paired with Papers 
+### 📑 Something paired with Papers
+- 🏛️ [Societal Hacking](https://github.com/thinkwee/SocioHack): [ICLR 2027 paper](https://arxiv.org/abs/2606.04075)
+- 🍱 [EnvLunch](https://github.com/thinkwee/EnvLunch): [ICLR 2027 paper](https://arxiv.org/abs/2610.33817)
+- 🐱 [HiMe](https://github.com/thinkwee/HiMe): [EMNLP 2026 demo paper](https://arxiv.org/abs/2607.21019)
+- 🔁 [Self-Play - Self Evo Gap](https://github.com/thinkwee/SelfPlay_SelfEvo_Gap): [ICML 2026 position paper](https://arxiv.org/abs/2603.02218)
 - 🪏 [Deep Data Research](https://github.com/thinkwee/DDR_Bench): [ICML 2026 paper](https://arxiv.org/abs/2602.02039)
 - 🤔 [Verifier-Free RL](https://github.com/thinkwee/NOVER): [EMNLP 2025 paper](https://aclanthology.org/2025.emnlp-main.378/)
 - 💻 [ChatDev](https://github.com/OpenBMB/ChatDev): [ACL 2024 paper](https://aclanthology.org/2024.acl-long.810/)
